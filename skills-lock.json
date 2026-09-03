@@ -1,0 +1,68 @@
+{
+  "version": 1,
+  "skills": {
+    "01-ui-conventions": {
+      "source": "skills.sh",
+      "sourceUrl": "https://skills.sh/p/4ypvWXMqzhjFEe9e",
+      "sourceType": "well-known",
+      "computedHash": "4505b46a76035d937349e46e65e31dda407ab5fce2d17feea9ed95adeecc3750",
+      "wellKnownDigest": "sha256:e406184d95d7fe69a559418f3b0c4fca3d87876be56f70b38674f481e3431ca8"
+    },
+    "02-store": {
+      "source": "skills.sh",
+      "sourceUrl": "https://skills.sh/p/4ypvWXMqzhjFEe9e",
+      "sourceType": "well-known",
+      "computedHash": "8fc56056d46b4a9531220e8a4e9f444b91ce3fc6c74bdfc1025fbfbea1a66483",
+      "wellKnownDigest": "sha256:8d655d3198c0045a4f4f3f820c9afef40bad3db49e6ba17ee08b261277da11af"
+    },
+    "03-service-and-auth": {
+      "source": "skills.sh",
+      "sourceUrl": "https://skills.sh/p/4ypvWXMqzhjFEe9e",
+      "sourceType": "well-known",
+      "computedHash": "dcbbaa30d238be8898c54573b5fd96f2de0c1b8d6d8b5a316690dccad2480234",
+      "wellKnownDigest": "sha256:65e97bdba786edb71967fa5d75736dbbcca8ec34f1db0ed2b1868d8add708066"
+    },
+    "04-router": {
+      "source": "skills.sh",
+      "sourceUrl": "https://skills.sh/p/4ypvWXMqzhjFEe9e",
+      "sourceType": "well-known",
+      "computedHash": "3d19847cecf35967bc6563d0491fb1a3302a33ff1e7f3ff9f54353af3a918bc6",
+      "wellKnownDigest": "sha256:83a1ad02fcb6c436fa2a2177b8664679c11a4d009485f36604c80e2eae9e860a"
+    },
+    "05-tanstack-query": {
+      "source": "skills.sh",
+      "sourceUrl": "https://skills.sh/p/4ypvWXMqzhjFEe9e",
+      "sourceType": "well-known",
+      "computedHash": "f45638ba4ad95809e54c102d5438ce592ded0268a8c3b25b61debd8b89258797",
+      "wellKnownDigest": "sha256:dbfcc379bba08096cac3b7503473d39dc20ab3d35539dbfbfaa9ca09dac2b1b0"
+    },
+    "06-form-validation": {
+      "source": "skills.sh",
+      "sourceUrl": "https://skills.sh/p/4ypvWXMqzhjFEe9e",
+      "sourceType": "well-known",
+      "computedHash": "148d26e89c728cb5646dd87d23eaeeb3c3ce3923521e398f5ac145271f86d9e8",
+      "wellKnownDigest": "sha256:9f98212ded9262c61742552c0c1117364631dbd82662049ad55f136060d55233"
+    },
+    "07-design-system": {
+      "source": "skills.sh",
+      "sourceUrl": "https://skills.sh/p/4ypvWXMqzhjFEe9e",
+      "sourceType": "well-known",
+      "computedHash": "43e151b203c4a56391ba10b31145945fb68f3089b050e3a971472337d90f4325",
+      "wellKnownDigest": "sha256:037155674cce7ba86f73f92aada3e908f080ecbb2ae7dbcf6ad939086fb93623"
+    },
+    "08-jira-task-logging": {
+      "source": "skills.sh",
+      "sourceUrl": "https://skills.sh/p/4ypvWXMqzhjFEe9e",
+      "sourceType": "well-known",
+      "computedHash": "32f304dad6fa79f3d7e42195ff8781debed1aee041bbfbe2eb2023125f946b38",
+      "wellKnownDigest": "sha256:b2a82da9dca408ee8920f65983381513982449da594a45e74d27a640096efef5"
+    },
+    "09-folder-structure": {
+      "source": "skills.sh",
+      "sourceUrl": "https://skills.sh/p/4ypvWXMqzhjFEe9e",
+      "sourceType": "well-known",
+      "computedHash": "8f47168d978d888cebc59178a323a91165149a700feda7a959241d52c3c7684d",
+      "wellKnownDigest": "sha256:e13ae2dfe4492f44271b26822b50d0bdd0812f34dbc6a78dd139493145969fa1"
+    }
+  }
+}
